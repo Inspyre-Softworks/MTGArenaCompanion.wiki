@@ -24,3 +24,5 @@
 
 ## Wish List
 - Incorporate the ability to build your decks card-by-card by using a community maintained and open-source manifest of cards.
+
+You can see screenshots of the parts of the program that are already completed [here](https://github.com/Inspyre-Softworks/MTGArenaCompanion/wiki/Screenshots)
